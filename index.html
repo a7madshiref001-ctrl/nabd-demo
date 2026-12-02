@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F4F1EA">
+<title>NABD · Gym system</title>
+<meta name="description" content="سيستم جيم كامل: الاستقبال والأعضاء والفلوس والكلاسات والأمان. ديمو على جيم HADID.">
+<link rel="icon" href="assets/img/nabd-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/nabd.css?v=12">
+<style>
+.hub{max-width:1180px;margin:0 auto;padding:0 20px}
+.hub-top{display:flex;align-items:center;gap:12px;padding:18px 0}
+.hub-top img{width:40px;height:40px;border-radius:12px}
+.hub-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding:24px 0 40px}
+.hub-hero h1{font:800 clamp(44px,6.4vw,88px)/.95 "CG";letter-spacing:-2px;margin:0;direction:ltr;text-align:start}
+.hub-hero .ar{font:600 clamp(17px,1.8vw,21px)/1.6 "ES";color:var(--ink2);margin:16px 0 24px;max-width:30ch}
+.hub-img{border-radius:28px;overflow:hidden;aspect-ratio:16/11;box-shadow:var(--sh3)}
+.hub-img img{width:100%;height:100%;object-fit:cover;animation:kenburns 30s ease-in-out infinite alternate}
+.hub-sec{padding:44px 0;border-top:1px solid var(--line)}
+.hub-sec h2{font:800 clamp(30px,4vw,48px)/1 "CG";letter-spacing:-1px;margin:0;direction:ltr;text-align:start}
+.hub-sec .ar{color:var(--ink3);font-weight:600;margin:8px 0 24px}
+.ph3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ph3 figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.ph3 img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ph3 figcaption{padding:14px 16px}
+.ph3 b{font:800 18px "CG";display:block;direction:ltr;text-align:start}
+.sec-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
+.sec-list div{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed var(--line)}
+.sec-list .ic{color:var(--ac);margin-top:3px}
+.feat{display:flex;flex-wrap:wrap;gap:8px}
+.feat span{padding:8px 13px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:14px}
+.feat span small{color:var(--ink3);font-weight:600;margin-inline-start:6px}
+.pins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.pins div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.pins b{font:800 20px "CG";display:block}
+@media (max-width:900px){.hub-hero{grid-template-columns:minmax(0,1fr)}.hub-img{order:-1}.ph3{grid-template-columns:minmax(0,1fr)}.sec-list{grid-template-columns:minmax(0,1fr)}.pins{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="hub">
+  <header class="hub-top"><img src="assets/img/nabd-mark.svg" alt=""><b style="font:800 20px CG">NABD</b><span class="demo-tag">DEMO</span><span class="sp"></span><a class="btn ghost hide-m" href="member.html">أبلكيشن الأعضاء</a><a class="btn pri" href="app.html">افتح السيستم</a></header>
+
+  <section class="hub-hero">
+    <div>
+      <h1>The whole gym. One screen.</h1>
+      <p class="ar">الاستقبال والأعضاء والفلوس والكلاسات والبرايفت، وكل خطوة متأمنة ومتسجلة. الديمو شغّال على جيم اسمه HADID.</p>
+      <div class="row w"><a class="btn pri xl" href="app.html">افتح السيستم</a><a class="btn xl" href="member.html">أبلكيشن العضو</a><a class="btn xl ghost" href="gate.html">شاشة البوابة</a></div>
+      <div class="pins"><div><span class="tiny mut">صاحب الجيم</span><b>1234</b></div><div><span class="tiny mut">المدير</span><b>1111</b></div><div><span class="tiny mut">الاستقبال</span><b>2222</b></div><div><span class="tiny mut">الكابتن</span><b>6001</b></div></div>
+    </div>
+    <div class="hub-img"><img src="assets/img/ph/hero.webp" alt="صالة جيم HADID"></div>
+  </section>
+
+  <section class="hub-sec">
+    <h2>Three screens</h2><div class="ar">نفس البيانات، كل واحد يشوف اللي يخصه</div>
+    <div class="ph3">
+      <figure><img src="assets/img/ph/desk.webp" alt="" loading="lazy"><figcaption><b>Front desk</b><span class="mut2">خانة واحدة: اكتب أو امسح، واللون يقولك يدخل ولا لأ وليه.</span></figcaption></figure>
+      <figure><img src="assets/img/ph/scan.webp" alt="" loading="lazy"><figcaption><b>Member app</b><span class="mut2">كارت على الموبايل بكود بيتغير كل 30 ثانية، وحجز الكلاسات وطلب التجميد.</span></figcaption></figure>
+      <figure><img src="assets/img/ph/front.webp" alt="" loading="lazy"><figcaption><b>Owner view</b><span class="mut2">الفرعين في شاشة، الإيراد والحضور والورديات لحظة بلحظة.</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="hub-sec">
+    <h2>Locked down</h2><div class="ar">محدش يقدر يلعب في الفلوس أو الدخول من غير ما يبان</div>
+    <div class="sec-list">
+      <div><svg class="ic" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg><span>البيانات متشفرة على الجهاز بمفتاح مينفعش يتنسخ.</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M15 8l2 2"/></svg><span>كل موظف باسمه وPIN، والـ PIN نفسه مش متخزن.</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span>الخصم الكبير والاسترجاع والإلغاء بـ PIN المدير.</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2"/></svg><span>سجل لكل عملية، وأي تعديل أو مسح فيه بيبان.</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><span>الدرج بيتقفل من غير ما الريسبشن يعرف المتوقع.</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2h-2zM18 18h2v2"/></svg><span>الكارت المزوّر أو القديم والسكرين شوت بيترفضوا.</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>الشاشة بتتقفل لوحدها، وزرار يقفل كل الشاشات مرة واحدة.</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg><span>نسخة يومية تلقائية، ونسخة متشفرة بباسورد تنزلها.</span></div>
+    </div>
+  </section>
+
+  <section class="hub-sec">
+    <h2>Everything inside</h2><div class="ar">مفيش حاجة الجيم بيعملها برّه السيستم</div>
+    <div class="feat">
+      <span>Check-in<small>الدخول</small></span><span>Members<small>الأعضاء</small></span><span>Plans<small>الباقات</small></span><span>Promo codes<small>أكواد الخصم</small></span><span>Freeze<small>التجميد</small></span><span>Transfer<small>نقل اشتراك</small></span><span>Upgrade<small>ترقية</small></span><span>Refunds<small>الاسترجاع</small></span><span>Debts<small>المتأخرات</small></span><span>Shifts<small>الورديات</small></span><span>Expenses<small>المصروفات</small></span><span>Classes<small>الكلاسات</small></span><span>Waitlist<small>الانتظار</small></span><span>Personal training<small>البرايفت</small></span><span>Body stats<small>القياسات</small></span><span>Programs<small>البرامج</small></span><span>Leads<small>العملاء المحتملين</small></span><span>WhatsApp<small>الرسايل</small></span><span>Guests<small>الضيوف</small></span><span>Lockers<small>اللوكرات</small></span><span>Equipment<small>الصيانة</small></span><span>Shop<small>المنتجات</small></span><span>Payroll<small>المرتبات</small></span><span>Permissions<small>الصلاحيات</small></span><span>Reports<small>التقارير</small></span><span>Two branches<small>فرعين</small></span><span>Gate kiosk<small>البوابة</small></span><span>Audit log<small>السجل</small></span>
+    </div>
+  </section>
+
+  <footer class="foot" style="padding:28px 0 40px"><span>NABD · ديمو ببيانات تجريبية على جيم HADID</span><a href="https://a7madshiref001-ctrl.github.io/athr/" target="_blank" rel="noopener">Built by ATHR</a></footer>
+</div>
+</body>
+</html>
